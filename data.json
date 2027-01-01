@@ -2,12 +2,110 @@
   "meta": {
     "title": "沪杭 AI 应用开发实习与校招岗位雷达",
     "subtitle": "面向 2028 届计算机硕士 · 覆盖上海 / 杭州 57 家大厂、外企与中厂",
-    "updatedAt": "2026-12-31 03:23 (Asia/Shanghai)",
+    "updatedAt": "2027-01-02 03:22 (Asia/Shanghai)",
     "nextAutoUpdate": "每日 03:00 (Asia/Shanghai) 自动检查更新",
     "totalCompanies": 57,
-    "referenceDate": "2026-12-31"
+    "referenceDate": "2027-01-02"
   },
   "changelog": [
+    {
+      "date": "2027-01-02 03:22",
+      "added": [
+        {
+          "channel": "日常实习",
+          "company": "阿里巴巴（阿里云／淘天／钉钉）",
+          "title": "日常实习生-1688-大模型应用算法（Prompt/RAG/Agent工作流/Function Calling与Tool Use·199906940005·杭州）",
+          "url": "https://campus-talent.alibaba.com/campus/position/199906940005"
+        },
+        {
+          "channel": "日常实习",
+          "company": "阿里巴巴（阿里云／淘天／钉钉）",
+          "title": "安全AGI实验室-安全大模型评测与增强算法实习生（199910840001·杭州/北京）",
+          "url": "https://campus-talent.alibaba.com/campus/position/199910840001"
+        },
+        {
+          "channel": "日常实习",
+          "company": "阿里巴巴（阿里云／淘天／钉钉）",
+          "title": "研究型实习生-Agent Harness-Accio Work（自主Agent核心能力与长程任务·199907820118·杭州/北京）",
+          "url": "https://campus-talent.alibaba.com/campus/position/199907820118"
+        },
+        {
+          "channel": "日常实习",
+          "company": "阿里巴巴（阿里云／淘天／钉钉）",
+          "title": "研究型实习生-Agent后训练算法（长程Agent SFT/RL/蒸馏·199910000008·杭州）",
+          "url": "https://campus-talent.alibaba.com/campus/position/199910000008"
+        },
+        {
+          "channel": "日常实习",
+          "company": "小红书",
+          "title": "Agent平台全栈研发工程师（练习生）（Agent评测与持续进化/Workflow编排/Memory/RAG/MCP·职位22526·上海/北京）",
+          "url": "https://job.xiaohongshu.com/campus/intern/position/22526"
+        },
+        {
+          "channel": "日常实习",
+          "company": "小红书",
+          "title": "大模型 GPU 调度研发工程师（练习生）（QuickSilver大模型平台万卡GPU调度与治理·职位20511·上海/北京）",
+          "url": "https://job.xiaohongshu.com/campus/intern/position/20511"
+        },
+        {
+          "channel": "秋招",
+          "company": "小红书",
+          "title": "【REDstar】大模型 Infra 工程师（RAI Studio全链路训练/推理/Agent底座·职位20622·上海/杭州/北京）",
+          "url": "https://job.xiaohongshu.com/campus/position/20622"
+        },
+        {
+          "channel": "秋招",
+          "company": "小红书",
+          "title": "【REDstar】Product Engineer-产品工程师（AI与全栈方向）-增长产品（AI Native增长大脑·职位21824·上海/北京）",
+          "url": "https://job.xiaohongshu.com/campus/position/21824"
+        },
+        {
+          "channel": "秋招",
+          "company": "小红书",
+          "title": "【REDstar】Product Engineer-产品工程师-社区内容方向（多模态生成与AI原生应用·职位21861·上海/北京）",
+          "url": "https://job.xiaohongshu.com/campus/position/21861"
+        },
+        {
+          "channel": "日常实习",
+          "company": "米哈游／莉莉丝／叠纸／鹰角／沐瞳",
+          "title": "米哈游 - 国际化 AI Agent 算法实习生（程序&技术类·10028·上海）",
+          "url": "https://jobs.mihoyo.com/#/campus/position"
+        },
+        {
+          "channel": "日常实习",
+          "company": "米哈游／莉莉丝／叠纸／鹰角／沐瞳",
+          "title": "米哈游 - AIGC算法研发实习生（AIGC Agent/多模态/3D/AI工具方向·8338·上海）",
+          "url": "https://jobs.mihoyo.com/#/campus/position"
+        },
+        {
+          "channel": "秋招",
+          "company": "米哈游／莉莉丝／叠纸／鹰角／沐瞳",
+          "title": "米哈游 - 平台研发-后端开发工程师（AI 应用方向·9250·上海） / 基础研究-AIGC算法研发工程师（AIGC Agent·8924·上海）",
+          "url": "https://jobs.mihoyo.com/#/campus/position"
+        }
+      ],
+      "closed": [
+        {
+          "channel": "日常实习",
+          "company": "字节跳动",
+          "title": "【01-02官网已下线】代码智能大模型算法实习生 - TRAE（LLM Post-training/Vibe Coding·A256498B·ByteIntern·上海）",
+          "url": "https://jobs.bytedance.com/campus/position/7593015374204438789/detail"
+        },
+        {
+          "channel": "日常实习",
+          "company": "字节跳动",
+          "title": "【01-02官网已下线】Agent算法实习生 / Agentic AI研究实习生 - Dev AI（Codebase·上海/杭州）",
+          "url": "https://jobs.bytedance.com/campus/position/7595444840675952901/detail"
+        },
+        {
+          "channel": "日常实习",
+          "company": "字节跳动",
+          "title": "【01-02官网已下线】AI Agent 开发实习生 - 计算（基础设施 A31360A·上海·ByteIntern）",
+          "url": "https://jobs.bytedance.com/campus/position/7600764543892031749/detail"
+        }
+      ],
+      "note": "完成 2027-01-02 沪杭 57 家企业官方 ATS/API、无头 Chrome CDP 及联网巡检（跨入 2027 年首个工作日巡检）：新增/补录 12 条，其中小红书官方 API（日常221/校招419）实盘捕获 01-01/01-02 新发日常实习 Agent 平台全栈研发练习生（22526）、大模型 GPU 调度研发练习生（20511）及 REDstar 大模型 Infra（20622）、12-31 更新 REDstar 增长产品/社区内容 Product Engineer（21824/21861），且 5 项 Ace 顶尖实习生全量在招；阿里巴巴（日常382/研究型225/校招430）补录 12-31 新发 1688 大模型应用算法（199906940005）、安全 AGI 实验室安全大模型评测与增强（199910840001）、Accio Work Agent Harness（199907820118）与 Agent 后训练算法（199910000008）并升级 Accio Work 直达链接（12 项显式 JD 全量在招）；米哈游官网 API 增至 204 岗并开放【2028届游戏程序早鸟实习】，新发国际化 AI Agent 算法实习生（10028）、AIGC 算法研发实习生（8338）及 2027 校招 AI 应用后端/AIGC Agent（9250/8924）。核验下线 3 条：字节跳动飞书 API 及页面实盘确认 TRAE 代码智能大模型（7593015374204438789）、Dev AI Agent（7595444840675952901）与计算 AI Agent（7600764543892031749）3 项日常实习已置为下线（其余 33 项直达 JD 均在招，且 2027-01-01 起第二阶段校招 2 次投递额度已正式刷新）。同步实盘确认：B站（实习305岗，12 项直达 JD 全在招）、MiniMax（119 岗，9 项 379481 直达 JD 全在招）、百度（7 项上海直达 JD 全在招）、腾讯 join.qq（839 岗）、网易（3 项直达 JD 在招）、快手、携程（2027 校招仍开放、留用实习暂未开启）、京东（88 岗）、Amazon（上海 5 项追踪岗在招）、PayPal（2028 届暑期 R0138873 在招）、SAP（2 项 iXp 在招）、阶跃星辰（141/26 岗）、星环科技（34 岗）、东方财富（67 岗）、涂鸦智能（14 岗）、群核科技、同花顺（86 岗）、合合信息（43 岗）、商汤（149 岗）、无问芯穹（17 岗）、蔚来（563 岗）、小鹏（406 岗）、得物（482 岗）、阅文（123 岗）、哈啰（413 岗）、零跑（1026 岗）、科大讯飞（778 岗）均正常在招；NVIDIA 上海降至 47 岗且在华实习/校招均为 0（维持 closed）、微软上海实习仍为 0（仅北京/苏州 2 岗）、拼多多实习仅 2 个非技术岗、思必驰（63 岗）/叮咚（8 岗）/eBay/恒生/有赞维持 closed。"
+    },
     {
       "date": "2026-12-31 03:23",
       "added": [
@@ -3011,7 +3109,7 @@
         "暑期实习",
         "秋招"
       ],
-      "dailyInternStatus": "全年滚动开放（12-31实测日常实习383岗、校招430岗；12-30新增/更新大模型推理性能优化199910040005、T-Star Lab大语言模型代码研发与AI研发领域专家模型，持续开放多模态大模型199911060007、智多星RL Data、千问办公Agent应用/评测/FDE、1688 Agent产品及多Agent安全审计等）",
+      "dailyInternStatus": "全年滚动开放（01-02实测日常实习382岗、研究型实习225岗、校招430岗；12-31新发1688大模型应用算法199906940005、安全AGI实验室安全大模型评测与增强199910840001、Accio Work Agent Harness 199907820118与Agent后训练算法199910000008，12项直达JD全量在招）",
       "summerInternStatus": "预计2027年春季启动2028届暑期转正实习",
       "campusRecruitStatus": "2027届秋招进入收尾与少量补录阶段（2026-12-09正式成立企业AI事业部整合千问办公/钉钉/Qoder/瓴羊；Qoder Cloud Agent、业务技术自营导购AI Agent开发及淘宝闪购C端Agent-阿里星在招，招满即关）",
       "roles": [
@@ -3030,12 +3128,40 @@
       "highlights": "2026-12-09成立企业AI事业部整合千问办公/钉钉/Qoder/瓴羊；聚焦Multi-Agent编排、RAG、Memory、MCP、流式与幻觉防护，偏好Cursor/Claude Code/Qoder重度用户与开源贡献。",
       "matchLevel": "高匹配",
       "officialUrl": "https://talent.alibaba.com/campus/position-list?lang=zh&keywords=Agent",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
-          "summary": "全年滚动开放（12-31实测日常实习383岗、校招430岗；12-30新增/更新大模型推理性能优化199910040005、T-Star Lab大语言模型代码研发与AI研发领域专家模型，持续开放多模态大模型199911060007、智多星RL Data、千问办公Agent应用/评测/FDE、1688 Agent产品及多Agent安全审计等）",
+          "summary": "全年滚动开放（01-02实测日常实习382岗、研究型实习225岗、校招430岗；12-31新发1688大模型应用算法199906940005、安全AGI实验室安全大模型评测与增强199910840001、Accio Work Agent Harness 199907820118与Agent后训练算法199910000008，12项直达JD全量在招）",
           "openings": [
+            {
+              "title": "研究型实习生-Agent后训练算法（长程Agent SFT/RL/蒸馏·199910000008·杭州）",
+              "url": "https://campus-talent.alibaba.com/campus/position/199910000008",
+              "postedDate": "2026-12-31",
+              "status": "open",
+              "linkType": "jd"
+            },
+            {
+              "title": "研究型实习生-Agent Harness-Accio Work（自主Agent核心能力与长程任务·199907820118·杭州/北京）",
+              "url": "https://campus-talent.alibaba.com/campus/position/199907820118",
+              "postedDate": "2026-12-31",
+              "status": "open",
+              "linkType": "jd"
+            },
+            {
+              "title": "安全AGI实验室-安全大模型评测与增强算法实习生（199910840001·杭州/北京）",
+              "url": "https://campus-talent.alibaba.com/campus/position/199910840001",
+              "postedDate": "2026-12-31",
+              "status": "open",
+              "linkType": "jd"
+            },
+            {
+              "title": "日常实习生-1688-大模型应用算法（Prompt/RAG/Agent工作流/Function Calling与Tool Use·199906940005·杭州）",
+              "url": "https://campus-talent.alibaba.com/campus/position/199906940005",
+              "postedDate": "2026-12-31",
+              "status": "open",
+              "linkType": "jd"
+            },
             {
               "title": "大模型推理性能优化实习生（199910040005·杭州）",
               "url": "https://campus-talent.alibaba.com/campus/position/199910040005",
@@ -3217,10 +3343,10 @@
             },
             {
               "title": "阿里国际（AIDC）大模型应用算法实习生（Accio Work Agent训练/自进化·杭州）",
-              "url": "https://talent.alibaba.com/campus/position-list?lang=zh&keywords=Accio",
+              "url": "https://campus-talent.alibaba.com/campus/position/199909020001",
               "postedDate": "2026-11-29",
               "status": "open",
-              "linkType": "portal"
+              "linkType": "jd"
             },
             {
               "title": "淘天集团日常实习生 - 业务技术 AI Agent 研发工程师（杭州）",
@@ -3389,7 +3515,7 @@
       "highlights": "支付宝端内AI助理与开放生态、金融级高并发与安全合规交付。",
       "matchLevel": "中匹配",
       "officialUrl": "https://talent.antgroup.com/campus-full-list?keywords=Agent",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -3470,9 +3596,9 @@
         "暑期实习",
         "秋招"
       ],
-      "dailyInternStatus": "全年滚动开放（含TikTok AI创新中心代码自进化Agent A186303A、TikTok直播Agent算法A43300、Seed大模型应用架构/质量效能Agent/MaaS Agent评测产品、AI Platform大模型算法/Agent桌面应用、抖音AI基建/研发中台/抖音相机Multi-Agent及TRAE等，明确支持2028届）",
+      "dailyInternStatus": "全年滚动开放（01-02核验33项上海/杭州日常实习直达JD在招，含Commercial AI 7698302607328233733直达JD；原TRAE代码智能7593015374204438789、Dev AI 7595444840675952901与计算AI Agent 7600764543892031749已下线；ByteIntern当前仅6个2027届岗，2028届暑期待春招）",
       "summerInternStatus": "ByteIntern 2028届预计2027年春招开启（Seed支持2027.9后毕业）",
-      "campusRecruitStatus": "在招：AI Platform Agent开发(7667885791859837237)/大模型应用开发(A156307)/Agent评测、模型数据工程大模型Agent Infra(A82881)、抖音Agent研发(A171424A)、火山方舟Agent基础系统(A135637)与TRAE等（8-03至12-31前两次投递额度今日截止，2027-01-01起刷新新一轮投递机会）",
+      "campusRecruitStatus": "2027-01-01起第二阶段2次投递额度已正式刷新（主批延至2027-05-31，官网全量4609岗/Agent相关1592岗，招满即下架）：在招AI Platform Agent开发(7667885791859837237)/大模型应用开发(A156307)/Agent评测、模型数据工程大模型Agent Infra(A82881)、抖音Agent研发(A171424A)、火山方舟Agent基础系统(A135637)与TRAE等",
       "roles": [
         "AI Agent全栈研发实习生",
         "LLM Agent全栈开发工程师",
@@ -3489,11 +3615,11 @@
       "highlights": "研发全生命周期AI化、智能代码助手、CodeReview、故障诊断；全栈与多步任务编排导向强。",
       "matchLevel": "高匹配",
       "officialUrl": "https://jobs.bytedance.com/campus/position?keywords=Agent",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
-          "summary": "全年滚动开放（含TikTok AI创新中心代码自进化Agent A186303A、TikTok直播Agent算法A43300、Seed大模型应用架构/质量效能Agent/MaaS Agent评测产品、AI Platform大模型算法/Agent桌面应用、抖音AI基建/研发中台/抖音相机Multi-Agent及TRAE等，明确支持2028届）",
+          "summary": "全年滚动开放（01-02核验33项上海/杭州日常实习直达JD在招，含Commercial AI 7698302607328233733直达JD；原TRAE代码智能7593015374204438789、Dev AI 7595444840675952901与计算AI Agent 7600764543892031749已下线；ByteIntern当前仅6个2027届岗，2028届暑期待春招）",
           "openings": [
             {
               "title": "算法（大模型方向）实习生 - 国际支付（A180564·上海）",
@@ -3611,9 +3737,10 @@
             },
             {
               "title": "LLM/Agent算法实习生 - Commercial AI（广告助手/智能客服Agent/Reasoning RL与Eval·上海）",
-              "url": "https://jobs.bytedance.com/campus/position?keywords=Commercial%20AI",
+              "url": "https://jobs.bytedance.com/campus/position/7698302607328233733/detail",
               "postedDate": "2026-12-07",
-              "status": "open"
+              "status": "open",
+              "linkType": "jd"
             },
             {
               "title": "Agent桌面应用开发实习生 - AI Platform（AgentOps平台/桌面端交互/Electron/Node.js·上海）",
@@ -3674,10 +3801,10 @@
               "linkType": "portal"
             },
             {
-              "title": "代码智能大模型算法实习生 - TRAE（LLM Post-training/Vibe Coding·A256498B·ByteIntern·上海）",
+              "title": "【01-02官网已下线】代码智能大模型算法实习生 - TRAE（LLM Post-training/Vibe Coding·A256498B·ByteIntern·上海）",
               "url": "https://jobs.bytedance.com/campus/position/7593015374204438789/detail",
               "postedDate": "2026-11-30",
-              "status": "open"
+              "status": "closed"
             },
             {
               "title": "豆包大模型 Agent Harness 算法实习生 - Data AML（火山方舟·A242905A·上海/杭州）",
@@ -3694,10 +3821,10 @@
               "linkType": "jd"
             },
             {
-              "title": "Agent算法实习生 / Agentic AI研究实习生 - Dev AI（Codebase·上海/杭州）",
+              "title": "【01-02官网已下线】Agent算法实习生 / Agentic AI研究实习生 - Dev AI（Codebase·上海/杭州）",
               "url": "https://jobs.bytedance.com/campus/position/7595444840675952901/detail",
               "postedDate": "2026-11-28",
-              "status": "open",
+              "status": "closed",
               "linkType": "portal"
             },
             {
@@ -3715,10 +3842,10 @@
               "linkType": "jd"
             },
             {
-              "title": "AI Agent 开发实习生 - 计算（基础设施 A31360A·上海·ByteIntern）",
+              "title": "【01-02官网已下线】AI Agent 开发实习生 - 计算（基础设施 A31360A·上海·ByteIntern）",
               "url": "https://jobs.bytedance.com/campus/position/7600764543892031749/detail",
               "postedDate": "2026-11-26",
-              "status": "open",
+              "status": "closed",
               "linkType": "jd"
             },
             {
@@ -3752,7 +3879,7 @@
         },
         "campus": {
           "status": "open",
-          "summary": "在招：AI Platform Agent开发(7667885791859837237)/大模型应用开发(A156307)/Agent评测、模型数据工程大模型Agent Infra(A82881)、抖音Agent研发(A171424A)、火山方舟Agent基础系统(A135637)与TRAE等（8-03至12-31前两次投递额度今日截止，2027-01-01起刷新新一轮投递机会）",
+          "summary": "2027-01-01起第二阶段2次投递额度已正式刷新（主批延至2027-05-31，官网全量4609岗/Agent相关1592岗，招满即下架）：在招AI Platform Agent开发(7667885791859837237)/大模型应用开发(A156307)/Agent评测、模型数据工程大模型Agent Infra(A82881)、抖音Agent研发(A171424A)、火山方舟Agent基础系统(A135637)与TRAE等",
           "openings": [
             {
               "title": "Agent开发工程师 - AI Platform（2027届校招·7667885791859837237·上海）",
@@ -3875,9 +4002,9 @@
         "暑期实习",
         "秋招"
       ],
-      "dailyInternStatus": "在招：大模型推理引擎研发(20173)、广告Agentic投放算法(19568)、Product Engineer-AI全栈(21988·28届)、Lab 1327全栈(AI native·21599·28届)、交互实验室Agent实习生(22205·28/29届)、Red-star AI Agent算法/Agentic RL与云原生Agent研发(28/29届)；原Agent产品研发(20736)12-28核验已关闭",
+      "dailyInternStatus": "在招（01-02官网API日常221岗）：01-02新发Agent平台全栈研发练习生(22526)、01-01新发大模型GPU调度研发练习生(20511)，持续开放用户理解算法(18132)、智能客服大模型/Agent算法(23541)、大模型算力平台(22154)、推理引擎(20173)、广告Agentic投放(19568)、Product Engineer-AI全栈(21988/20828·28届)等",
       "summerInternStatus": "Ace顶尖实习生计划与暑期实习面向在校生",
-      "campusRecruitStatus": "2027校招冬季补录窗口持续至今日（12-31，招满即止），官网API在招422岗（含12-31更新AI智能投放全栈22407、REDstar智能客服LLM Agent 20875、点点Agent Harness基础模型23041、数据与AI应用研发21985、Lab 1327全栈21868、支付结算Product Engineer 22485及【REDstar】点点Agent研发21822等）",
+      "campusRecruitStatus": "官网API在招419岗（跨年后REDstar与部分2027校招仍在招）：01-01新发【REDstar】大模型Infra(20622)及12-31更新【REDstar】增长产品/社区内容Product Engineer(21824/21861)、AI智能投放全栈(22407)、智能客服LLM Agent(20875)、点点Agent Harness基础模型(23041)、Ace顶尖实习生(15687/19776/19771/19941/20632)全量在招",
       "roles": [
         "Agent产品研发实习生",
         "大模型Agent开发（AI Coding）",
@@ -3895,12 +4022,26 @@
       "highlights": "长任务Harness、执行器、沙箱权限、轨迹回放与定位；社招【点点专项】明确要求LangGraph/Dify/Spring AI。",
       "matchLevel": "高匹配",
       "officialUrl": "https://job.xiaohongshu.com/campus/intern",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
-          "summary": "在招：大模型MaaS产品运营(22148·12-28)、大模型推理引擎研发(20173)、广告Agentic投放算法(19568)、Product Engineer-AI全栈(21988/20828·28届)、Lab 1327全栈(21599·28届)、交互实验室Agent(22205·28/29届)、大模型AI Infra(23407)、Red-star AI Agent算法与云原生Agent研发；原Agent产品研发(20736)已关闭",
+          "summary": "在招（01-02官网API日常221岗）：01-02新发Agent平台全栈研发练习生(22526)、01-01新发大模型GPU调度研发练习生(20511)，持续开放用户理解算法(18132)、智能客服大模型/Agent算法(23541)、大模型算力平台(22154)、推理引擎(20173)、广告Agentic投放(19568)、Product Engineer-AI全栈(21988/20828·28届)等",
           "openings": [
+            {
+              "title": "大模型 GPU 调度研发工程师（练习生）（QuickSilver大模型平台万卡GPU调度与治理·职位20511·上海/北京）",
+              "url": "https://job.xiaohongshu.com/campus/intern/position/20511",
+              "postedDate": "2027-01-01",
+              "status": "open",
+              "linkType": "jd"
+            },
+            {
+              "title": "Agent平台全栈研发工程师（练习生）（Agent评测与持续进化/Workflow编排/Memory/RAG/MCP·职位22526·上海/北京）",
+              "url": "https://job.xiaohongshu.com/campus/intern/position/22526",
+              "postedDate": "2027-01-02",
+              "status": "open",
+              "linkType": "jd"
+            },
             {
               "title": "用户理解算法实习生（LLM/Agent兴趣表征与消费意图知识基座·职位18132·上海/北京）",
               "url": "https://job.xiaohongshu.com/campus/intern/position/18132",
@@ -4048,8 +4189,29 @@
         },
         "campus": {
           "status": "open",
-          "summary": "2027校招冬季补录窗口持续至今日（12-31，招满即止），官网API在招422岗（含12-31更新AI智能投放全栈22407、REDstar智能客服LLM Agent 20875、点点Agent Harness基础模型23041、数据与AI应用研发21985、Lab 1327全栈21868、支付结算Product Engineer 22485及【REDstar】点点Agent研发21822等）",
+          "summary": "官网API在招419岗（跨年后REDstar与部分2027校招仍在招）：01-01新发【REDstar】大模型Infra(20622)及12-31更新【REDstar】增长产品/社区内容Product Engineer(21824/21861)、AI智能投放全栈(22407)、智能客服LLM Agent(20875)、点点Agent Harness基础模型(23041)、Ace顶尖实习生(15687/19776/19771/19941/20632)全量在招",
           "openings": [
+            {
+              "title": "【REDstar】Product Engineer-产品工程师-社区内容方向（多模态生成与AI原生应用·职位21861·上海/北京）",
+              "url": "https://job.xiaohongshu.com/campus/position/21861",
+              "postedDate": "2026-12-31",
+              "status": "open",
+              "linkType": "jd"
+            },
+            {
+              "title": "【REDstar】Product Engineer-产品工程师（AI与全栈方向）-增长产品（AI Native增长大脑·职位21824·上海/北京）",
+              "url": "https://job.xiaohongshu.com/campus/position/21824",
+              "postedDate": "2026-12-31",
+              "status": "open",
+              "linkType": "jd"
+            },
+            {
+              "title": "【REDstar】大模型 Infra 工程师（RAI Studio全链路训练/推理/Agent底座·职位20622·上海/杭州/北京）",
+              "url": "https://job.xiaohongshu.com/campus/position/20622",
+              "postedDate": "2027-01-01",
+              "status": "open",
+              "linkType": "jd"
+            },
             {
               "title": "【2027校招】全栈研发工程师（AI 智能投放方向·MasterAgent意图路由与垂类Agent体系·职位22407·上海/北京）",
               "url": "https://job.xiaohongshu.com/campus/position/22407",
@@ -4277,7 +4439,7 @@
       "highlights": "任务规划、长短期记忆、RAG、MCP、多智能体协同与高并发低延迟分布式系统。",
       "matchLevel": "中匹配",
       "officialUrl": "https://careers.pddglobalhr.com/campus/intern",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "closed",
@@ -4350,7 +4512,7 @@
       "highlights": "基于LLM API、RAG、工具调用与工作流编排构建内部提效工具与业务应用。",
       "matchLevel": "中匹配",
       "officialUrl": "https://zhaopin.meituan.com/web/campus",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -4516,7 +4678,7 @@
       "highlights": "高性能推理与Agent Memory、GraphRAG/Agentic Search、长期记忆与多步规划。",
       "matchLevel": "高匹配",
       "officialUrl": "https://careers.tencent.com/search.html?keyword=Agent",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -4832,9 +4994,9 @@
         "暑期实习",
         "秋招"
       ],
-      "dailyInternStatus": "12-30官网新发AI工具开发实习生(内容风控/LLM API/Agent框架·31925)、多模态计算引擎研发(Ray/Lance·31915)与AI模型实习生(31921)，常态化开放大模型算法(Agent与内容理解·31884)、全栈开发(AI知识工程31839 / AI工程31880)、AI设计工程(31625)及B-UP强化学习Infra等（实习列表313岗）",
+      "dailyInternStatus": "全年滚动开放（01-02官网实测实习305岗，12项追踪直达JD全量在招：含AI工具开发实习生31925、多模态计算引擎31915、AI模型实习生31921、AI知识工程全栈31839、大模型Agent与内容理解31884/31882、AI工程全栈31880、AI设计工程31625及B-UP强化学习Infra等）",
       "summerInternStatus": "B-UP顶尖技术人才计划实习面向2027届及以后在校生开放（含多模态Agent，支持转正）",
-      "campusRecruitStatus": "2027届校招官方主批今日（12-31）最后截止：官网校招列表在招【B-UP】强化学习RL Infra(29554)、音视频强化学习RL算法(29586·Agentic RL)、updream Agent应用开发(31063)/Agent开发(30904)、主站AI创作项目工程师(29719)及多模态数据研发(29910)/音视频生成数据算法(31828)",
+      "campusRecruitStatus": "01-02官网实测2027届校招岗（含B-UP强化学习RL Infra 29554、音视频RL算法29586、多模态数据研发29910、音视频生成数据31828及Agent应用开发工程师等）仍在架开放投递",
       "roles": [
         "Agent应用开发工程师",
         "AI搜索与内容Agent研发"
@@ -4849,11 +5011,11 @@
       "highlights": "结合社区内容生态、对话式AI搜索与互动场景进行AI原生应用与智能体研发。",
       "matchLevel": "中匹配",
       "officialUrl": "https://jobs.bilibili.com/campus/positions",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
-          "summary": "12-30官网新发AI工具开发实习生(内容风控/LLM API/Agent框架·31925)、多模态计算引擎研发(Ray/Lance·31915)与AI模型实习生(31921)，常态化开放大模型算法(Agent与内容理解·31884)、全栈开发(AI知识工程31839 / AI工程31880)、AI设计工程(31625)及B-UP强化学习Infra等（实习列表313岗）",
+          "summary": "全年滚动开放（01-02官网实测实习305岗，12项追踪直达JD全量在招：含AI工具开发实习生31925、多模态计算引擎31915、AI模型实习生31921、AI知识工程全栈31839、大模型Agent与内容理解31884/31882、AI工程全栈31880、AI设计工程31625及B-UP强化学习Infra等）",
           "openings": [
             {
               "title": "AI 工具开发实习生（内容风控方向·Prompt调优/LLM API/RAG/Agent框架·31925·上海）",
@@ -4963,7 +5125,7 @@
         },
         "campus": {
           "status": "open",
-          "summary": "2027届校招官方主批今日（12-31）最后截止：官网校招列表在招【B-UP】强化学习RL Infra(29554)、音视频强化学习RL算法(29586·Agentic RL)、updream Agent应用开发(31063)/Agent开发(30904)、主站AI创作项目工程师(29719)及多模态数据研发(29910)/音视频生成数据算法(31828)",
+          "summary": "01-02官网实测2027届校招岗（含B-UP强化学习RL Infra 29554、音视频RL算法29586、多模态数据研发29910、音视频生成数据31828及Agent应用开发工程师等）仍在架开放投递",
           "openings": [
             {
               "title": "【B-UP】强化学习RL Infra工程师（校招）（vLLM/SGLang/verl异步RL·29554·上海/北京）",
@@ -5048,7 +5210,7 @@
       ],
       "dailyInternStatus": "滚动开放AI应用后端日常实习",
       "summerInternStatus": "2028届暑期实习预计2027年春启动",
-      "campusRecruitStatus": "2027届秋招网申今日（2026-12-31）最后截止，在招云原生/大数据平台AI Agent(MJ036678/MJ036677)及Agent应用开发后端",
+      "campusRecruitStatus": "01-02官网careers.ctrip.com核验2027届应届校招生通道仍保持开放（8月26日起招满即止），全球门户204岗（中国区398岗含多模态大模型算法工程师等）；留用实习生标注暂未开启",
       "roles": [
         "AI Agent应用开发工程师",
         "大模型应用后端工程师"
@@ -5064,7 +5226,7 @@
       "highlights": "旅游垂类智能客服与AI行程规划助手；明确要求LangGraph/CrewAI、MCP、RAG与Agent Loop。",
       "matchLevel": "高匹配",
       "officialUrl": "https://careers.trip.com/campus",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -5086,7 +5248,7 @@
         },
         "campus": {
           "status": "open",
-          "summary": "2027届秋招网申今日（2026-12-31）最后截止，在招云原生/大数据平台AI Agent(MJ036678/MJ036677)及Agent应用开发后端",
+          "summary": "01-02官网careers.ctrip.com核验2027届应届校招生通道仍保持开放（8月26日起招满即止），全球门户204岗（中国区398岗含多模态大模型算法工程师等）；留用实习生标注暂未开启",
           "openings": [
             {
               "title": "2027届 云原生研发工程师（AI Agent 方向·Harness/MCP·MJ036678·12-31截止·上海）",
@@ -5147,7 +5309,7 @@
       "highlights": "内部办公提效与微服务集成、HR智能助手、游戏NPC与工业化多Agent协作。",
       "matchLevel": "中匹配",
       "officialUrl": "https://campus.163.com/app/job/position",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -5270,7 +5432,7 @@
       "highlights": "围绕昇腾生态做垂域微调、训推加速、分布式优化与云端AI应用落地，开源贡献加分明显。",
       "matchLevel": "中匹配",
       "officialUrl": "https://career.huawei.com/reccampportal/portal5/campus-recruitment.html",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -5349,7 +5511,7 @@
       "highlights": "负责Agent沙盒建设、轨迹合成、长上下文与仓库级建模，推动Coding Agent与DeepResearch Agent落地。",
       "matchLevel": "高匹配",
       "officialUrl": "https://campus.jd.com/api/wx/position/index",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -5422,7 +5584,7 @@
       "highlights": "文心与千帆大模型平台多Agent框架商业化落地，日常实习对2028届友好。",
       "matchLevel": "高匹配",
       "officialUrl": "https://talent.baidu.com/jobs/list?recruitType=INTERN",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -5557,7 +5719,7 @@
       "highlights": "聚焦音视频生成、电商/本地生活与AI互动Agent应用研发。",
       "matchLevel": "中匹配",
       "officialUrl": "https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?name=AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -5649,7 +5811,7 @@
       "highlights": "工程规范度高、WLB好，依托Office/Azure/Copilot团队做云原生与多步Agent编排，重内推。",
       "matchLevel": "中匹配",
       "officialUrl": "https://jobs.careers.microsoft.com/global/en/search?q=AI%20Agent&lc=Shanghai%2C%20China",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -5729,7 +5891,7 @@
       "highlights": "SAP全球三大研发中心之一，聚焦ERP（供应链/财务/HR）中的企业级Copilot与Agent落地。",
       "matchLevel": "中匹配",
       "officialUrl": "https://jobs.sap.com/search/?q=AI&locationsearch=Shanghai",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -5833,7 +5995,7 @@
       "highlights": "聚焦AWS云计算服务（Amazon Bedrock大模型集成与Agent编排）及跨境电商AI工程。",
       "matchLevel": "中匹配",
       "officialUrl": "https://www.amazon.jobs/en/search?base_query=AI+Agent&loc_query=Shanghai%2C+China",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -5929,7 +6091,7 @@
         "暑期实习",
         "秋招"
       ],
-      "dailyInternStatus": "12-30官网Workday实盘核验：中国区Intern(Fixed Term)与Univ Employment岗位数已归零（上海仅余51项社招资深岗），原追踪14项AI/Agent/Infra实习JR均已下架，日常实习通道暂关闭",
+      "dailyInternStatus": "01-02 Workday官网核验上海共47岗，China区Intern(Fixed Term)及New College Graduate在招数均为0，维持closed（持续监控复招）",
       "summerInternStatus": "面向硕博与优秀本科生的暑期实习通道",
       "campusRecruitStatus": "12-23官网Workday实盘核验：上海2027届校招全部3个NCG岗位（JR2030462、JR2028578、JR2030657）已下架清零（全中国区NCG仅余台北），上海校招通道改为closed；14个具名JR日常/春季实习仍在招",
       "roles": [
@@ -5946,11 +6108,11 @@
       "highlights": "偏硬核底层推理引擎、GPU加速与AI Agent底层算力优化，工程含金量极高。",
       "matchLevel": "中匹配",
       "officialUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "closed",
-          "summary": "12-30官网Workday实盘核验：中国区Intern(Fixed Term)与Univ Employment岗位数已归零（上海仅余51项社招资深岗），原追踪14项AI/Agent/Infra实习JR均已下架，日常实习通道暂关闭",
+          "summary": "01-02 Workday官网核验上海共47岗，China区Intern(Fixed Term)及New College Graduate在招数均为0，维持closed（持续监控复招）",
           "openings": [
             {
               "title": "Applied Deep Learning Algorithm Intern, Autonomous Driving - 2027（JR2030779-1·NDAS Alpamayo智驾大模型与数据闭环·上海）",
@@ -6129,7 +6291,7 @@
       "highlights": "成熟外企研发中心，侧重大模型在跨境电商对话、搜索推荐与风控中的稳定工程落地。",
       "matchLevel": "中匹配",
       "officialUrl": "https://jobs.ebayinc.com/us/en/search-results?keywords=AI&location=Shanghai",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "closed",
@@ -6195,7 +6357,7 @@
       "highlights": "全球金融科技巨头研发中心，强调高可靠金融后端与LLM风控/客服应用结合。",
       "matchLevel": "中匹配",
       "officialUrl": "https://paypal.eightfold.ai/careers?query=AI&location=Shanghai",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "closed",
@@ -6269,7 +6431,7 @@
       "highlights": "排障/多智能体路由、上下文传递、超时重试降级与流式优化；工程岗无硬性论文要求。",
       "matchLevel": "高匹配",
       "officialUrl": "https://www.minimax.cn/careers",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -6435,7 +6597,7 @@
       "highlights": "聚焦“AI+终端（手机/汽车/IoT）”与自研Step基模向Agent交互流与产品的工程转化。",
       "matchLevel": "高匹配",
       "officialUrl": "https://app.mokahr.com/campus-recruitment/step/94905#/jobs",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -6550,7 +6712,7 @@
       "highlights": "「无限原力」顶尖人才计划重点布局Agentic AI与Coding智能体；AI Native标准产品与企业大模型定制交付；重日志评测排障与工程架构能力。",
       "matchLevel": "高匹配",
       "officialUrl": "https://hr.sensetime.com/campus",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -6659,7 +6821,7 @@
       "highlights": "国内AI原生搜索与专业文档处理代表，聚焦非结构化长文本检索与问答落地。",
       "matchLevel": "高匹配",
       "officialUrl": "https://www.liepin.com/zhaopin/?key=%E7%A7%98%E5%A1%94%E7%A7%91%E6%8A%80%20AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -6728,7 +6890,7 @@
       "highlights": "聚焦AI原生基础设施与Agentic MaaS，底层推理框架与Agent运行时架构技术硬核。",
       "matchLevel": "中匹配",
       "officialUrl": "https://infinigence.jobs.feishu.cn/088717",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -6807,7 +6969,7 @@
       "highlights": "基于“妙想”金融大模型落地金融Agent；面试高频考Text-to-SQL、多表关联、多轮上下文与MCP集成。",
       "matchLevel": "高匹配",
       "officialUrl": "https://zhaopin.eastmoney.com/campus-recruitment/eastmoney/92400#/jobs",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -6893,7 +7055,7 @@
       "highlights": "科创板上市基础软件厂，拥有分布式向量数据库、LLMOps平台与企业级AI智能体（TKH）。",
       "matchLevel": "高匹配",
       "officialUrl": "https://app.mokahr.com/campus_apply/transwarp",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -6973,7 +7135,7 @@
       "highlights": "深耕复杂文档解析、OCR+LLM智能文档处理（IDP）与商业大数据Agent，与OCR经历高度契合。",
       "matchLevel": "高匹配",
       "officialUrl": "https://intsig.zhiye.com/campus/jobs",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -7076,7 +7238,7 @@
       "highlights": "专精特新“小巨人”，在文档审核、垂直行业大模型私有化、知识图谱与Agent工作流积累深厚。",
       "matchLevel": "高匹配",
       "officialUrl": "https://www.liepin.com/zhaopin/?key=%E8%BE%BE%E8%A7%82%E6%95%B0%E6%8D%AE%20AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -7141,7 +7303,7 @@
       "highlights": "拥有DUI开放平台与DFM大模型，聚焦车载、家居与B端“语音+LLM多模态Agent”落地。",
       "matchLevel": "中匹配",
       "officialUrl": "https://aispeech.zhiye.com/Campus",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "closed",
@@ -7190,7 +7352,7 @@
         "暑期实习",
         "秋招"
       ],
-      "dailyInternStatus": "12-31飞书官网增至584岗（含68项Agent方向）：在招NIO Skyworks AI平台软件研发、蔚来AGI超星计划（座舱Agentic RL A02379 / AI Agent安全A257715 / 销售Agentic RL A163164）、冬季实习AI平台产品经理/AI软件研发工程师及VAS大模型应用等",
+      "dailyInternStatus": "01-02飞书官网563岗在招（AGI超星计划面向销售Agentic RL A163164、AI Agent安全A257715及冬季实习AI软件研发/AI平台产品经理4项直达JD全量online=1）",
       "summerInternStatus": "VAS团队日常与暑期实习多含转正机会",
       "campusRecruitStatus": "校招与社招含大模型应用与座舱智能体开发",
       "roles": [
@@ -7208,11 +7370,11 @@
       "highlights": "车辆数据分析、智能座舱、制造工艺与业务提效中的智能工作流落地，明确要求RAG与MCP。",
       "matchLevel": "高匹配",
       "officialUrl": "https://nio.jobs.feishu.cn/campus",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
-          "summary": "12-31飞书官网增至584岗（含68项Agent方向）：在招NIO Skyworks AI平台软件研发、蔚来AGI超星计划（座舱Agentic RL A02379 / AI Agent安全A257715 / 销售Agentic RL A163164）、冬季实习AI平台产品经理/AI软件研发工程师及VAS大模型应用等",
+          "summary": "01-02飞书官网563岗在招（AGI超星计划面向销售Agentic RL A163164、AI Agent安全A257715及冬季实习AI软件研发/AI平台产品经理4项直达JD全量online=1）",
           "openings": [
             {
               "title": "蔚来AGI超星计划-AI Agent安全关键算法和系统研究（A257715·上海）",
@@ -7345,7 +7507,7 @@
       "highlights": "算力与数据资源极多，车端与云端Agent结合紧密。",
       "matchLevel": "中匹配",
       "officialUrl": "https://www.lixiang.com/employ/campus/list.html",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -7435,7 +7597,7 @@
       "highlights": "聚焦车载Agent、智能座舱大模型架构、多模态交互与自动化评测体系。",
       "matchLevel": "中匹配",
       "officialUrl": "https://xiaopeng.jobs.feishu.cn/campus",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -7561,7 +7723,7 @@
       "highlights": "涉及VLM/LLM微调、云端数据流水线与Corner Case远程决策Agent。",
       "matchLevel": "中匹配",
       "officialUrl": "https://hellobike.zhiye.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -7647,7 +7809,7 @@
       "highlights": "社区活动搭建、推荐诊断、数仓BI大模型集成、商品鉴别与导购中的Master Agent落地。",
       "matchLevel": "中匹配",
       "officialUrl": "https://poizon.jobs.feishu.cn/index",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -7737,7 +7899,7 @@
       "highlights": "面向音频与内容场景设计Agent系统，明确要求任务拆解、工具调用、MCP与Memory管理。",
       "matchLevel": "高匹配",
       "officialUrl": "https://www.liepin.com/zhaopin/?key=%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85%20Agent",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -7802,7 +7964,7 @@
       "highlights": "聚焦网文大模型应用、AI辅助创作与角色扮演（Role-play）互动智能体。",
       "matchLevel": "中匹配",
       "officialUrl": "https://join.yuewen.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -7881,7 +8043,7 @@
       "highlights": "偏向产业供应链与运营提效（自动化客诉处理、智能选品与运营决策Agent）。",
       "matchLevel": "中匹配",
       "officialUrl": "https://ddmcxz.zhiye.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "closed",
@@ -7930,8 +8092,8 @@
         "暑期实习",
         "秋招"
       ],
-      "dailyInternStatus": "米哈游官网12-31实盘在招200岗（含AI创新应用绝区零10023[面向28届+]、AI画布全栈9993、基模LLM预训练数据10021、社区策略产品Agent 9817及游戏AI研发Agent 8337等）；莉莉丝/叠纸/鹰角/沐瞳同步滚动开放AI/Agent日常实习",
-      "summerInternStatus": "上海游戏大厂暑期实习技术氛围浓、转正率高",
+      "dailyInternStatus": "米哈游官网API实盘204岗在招（较12-31 200岗新增）：01-02捕获新发国际化AI Agent算法实习生(10028)及AIGC算法研发实习生(8338·AIGC Agent/AI工具)，持续开放基模LLM预训练数据算法(10021)、绝区零AI创新应用(10023·28届+)、AI画布全栈(9993)、社区策略产品(9817)与游戏AI研发(8337)；原9834维持下架",
+      "summerInternStatus": "米哈游已上线【2028届游戏程序早鸟实习】（9968-9977，上海客户端/服务器/引擎/构建/测开），AI/Agent实习继续通过实习生专项与2028届暑期窗口滚动开放",
       "campusRecruitStatus": "核验米哈游2027届秋招官网仍有78个岗位开放投递（含Agent开发9560、Agent算法研究员8919、游戏AI Agent 8925、大模型预训练Agentic Models 8935·上海）",
       "roles": [
         "AI研发工程师（Agent研发管线）",
@@ -7947,12 +8109,26 @@
       "highlights": "将AI Agent落地于游戏自动化测试、代码/脚本/资产生成、剧情与NPC智能体。",
       "matchLevel": "中匹配",
       "officialUrl": "https://jobs.mihoyo.com/#/campus/position",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
-          "summary": "米哈游官网12-31实盘在招200岗（含AI创新应用绝区零10023[面向28届+]、AI画布全栈9993、基模LLM预训练数据10021、社区策略产品Agent 9817及游戏AI研发Agent 8337等）；莉莉丝/叠纸/鹰角/沐瞳同步滚动开放AI/Agent日常实习",
+          "summary": "米哈游官网API实盘204岗在招（较12-31 200岗新增）：01-02捕获新发国际化AI Agent算法实习生(10028)及AIGC算法研发实习生(8338·AIGC Agent/AI工具)，持续开放基模LLM预训练数据算法(10021)、绝区零AI创新应用(10023·28届+)、AI画布全栈(9993)、社区策略产品(9817)与游戏AI研发(8337)；原9834维持下架",
           "openings": [
+            {
+              "title": "米哈游 - AIGC算法研发实习生（AIGC Agent/多模态/3D/AI工具方向·8338·上海）",
+              "url": "https://jobs.mihoyo.com/#/campus/position",
+              "postedDate": "2027-01-01",
+              "status": "open",
+              "linkType": "portal"
+            },
+            {
+              "title": "米哈游 - 国际化 AI Agent 算法实习生（程序&技术类·10028·上海）",
+              "url": "https://jobs.mihoyo.com/#/campus/position",
+              "postedDate": "2027-01-01",
+              "status": "open",
+              "linkType": "portal"
+            },
             {
               "title": "米哈游 - LLM预训练数据算法实习生（STEM方向）-基模（10021·上海/北京）",
               "url": "https://jobs.mihoyo.com/#/campus/position",
@@ -8010,13 +8186,20 @@
         },
         "summer": {
           "status": "upcoming",
-          "summary": "米哈游官网已抢先开放「2028届游戏程序早鸟实习」（客户端/服务器/引擎/渲染/测试等9岗）；AI/Agent 方向2028届暑期专项预计随春招集中开启",
+          "summary": "米哈游已上线【2028届游戏程序早鸟实习】（9968-9977，上海客户端/服务器/引擎/构建/测开），AI/Agent实习继续通过实习生专项与2028届暑期窗口滚动开放",
           "openings": []
         },
         "campus": {
           "status": "open",
           "summary": "核验米哈游2027届秋招官网仍有78个岗位开放投递（含Agent开发9560、Agent算法研究员8919、游戏AI Agent 8925、大模型预训练Agentic Models 8935·上海）",
           "openings": [
+            {
+              "title": "米哈游 - 平台研发-后端开发工程师（AI 应用方向·9250·上海） / 基础研究-AIGC算法研发工程师（AIGC Agent·8924·上海）",
+              "url": "https://jobs.mihoyo.com/#/campus/position",
+              "postedDate": "2027-01-01",
+              "status": "open",
+              "linkType": "portal"
+            },
             {
               "title": "【米哈游2027校招在招】平台研发-Agent开发工程师(9560) / 基础研究-Agent算法研究员(8919) / 游戏AI研发工程师(Agent方向·8925)（上海）",
               "url": "https://jobs.mihoyo.com/#/campus/position",
@@ -8066,7 +8249,7 @@
       "highlights": "金融大模型智能体架构、多智能体系统、长程推理、持久化记忆与GUI Agent落地。",
       "matchLevel": "高匹配",
       "officialUrl": "https://campus.10jqka.com.cn/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8166,7 +8349,7 @@
       "highlights": "强看重后端基础（JVM/MySQL/Redis）+ Agent工具链（MCP、多模型网关、LangGraph状态、JSON稳定性）。",
       "matchLevel": "高匹配",
       "officialUrl": "https://campus.hundsun.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "closed",
@@ -8231,7 +8414,7 @@
       "highlights": "已推出跨境AI数字员工平台LianLian XWorker，聚焦跨境支付、合规审核与风控场景的AI Agent、Skill及业务流程自动化落地。",
       "matchLevel": "中匹配",
       "officialUrl": "https://www.liepin.com/zhaopin/?key=%E8%BF%9E%E8%BF%9E%E6%95%B0%E5%AD%97%20AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "upcoming",
@@ -8290,7 +8473,7 @@
       "highlights": "基于“观澜”大模型与多模态体系，推动智能安防、工业视觉与企业级Agent落地。",
       "matchLevel": "中匹配",
       "officialUrl": "https://campushr.hikvision.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8376,7 +8559,7 @@
       "highlights": "基于多模态行业大模型在智慧城市、智能制造场景落地AI Agent与业务系统。",
       "matchLevel": "中匹配",
       "officialUrl": "https://job.dahuatech.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8443,7 +8626,7 @@
       "highlights": "明确要求Agent框架搭建、工具平台开发以及Prompt/微调、ReAct、Function Calling与MCP协议。",
       "matchLevel": "高匹配",
       "officialUrl": "https://job.ezviz.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8509,7 +8692,7 @@
       "highlights": "车机端智能体（Eva）、AI OS交互及企业内部Data Agent、Text-to-SQL工作流落地。",
       "matchLevel": "中匹配",
       "officialUrl": "https://campus.geely.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8574,7 +8757,7 @@
       "highlights": "车载语音、多模态交互及智能座舱Agent落地研发。",
       "matchLevel": "中匹配",
       "officialUrl": "https://leapmotor.zhiye.com/campus",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8645,7 +8828,7 @@
       "highlights": "将RPA流程自动化与大模型、AI Agent深度融合，极客文化浓、重Python自动化落地。",
       "matchLevel": "高匹配",
       "officialUrl": "https://www.liepin.com/zhaopin/?key=%E5%BD%B1%E5%88%80%20AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8711,7 +8894,7 @@
       "highlights": "国产IPA（智能流程自动化）与AI Agent代表企业，核心产品聚焦大模型数字员工与工作流。",
       "matchLevel": "高匹配",
       "officialUrl": "https://www.liepin.com/zhaopin/?key=%E5%AE%9E%E5%9C%A8%E6%99%BA%E8%83%BD%20AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8783,7 +8966,7 @@
       "highlights": "空间大模型、3D生成与工业数字孪生中的AI工程化与自动化工作流建设。",
       "matchLevel": "中匹配",
       "officialUrl": "https://app.mokahr.com/campus_apply/qunhemail/2832#/jobs",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8879,7 +9062,7 @@
       "highlights": "全球领先的视觉算法与多模态AI公司，与视觉论文和Python工程背景有交集。",
       "matchLevel": "中匹配",
       "officialUrl": "https://www.arcsoft.com.cn/job/JobList.html",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -8951,7 +9134,7 @@
       "highlights": "聚焦AI+AR眼镜与AI-Native UI本地智能体框架。",
       "matchLevel": "中匹配",
       "officialUrl": "https://www.liepin.com/zhaopin/?key=Rokid%20AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -9031,7 +9214,7 @@
       "highlights": "深度融合AI+IoT，聚焦语音AI交互、智能硬件与垂直大模型应用，重实战动手能力。",
       "matchLevel": "高匹配",
       "officialUrl": "https://app.mokahr.com/campus-recruitment/tuya/147434",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -9128,7 +9311,7 @@
       "highlights": "积极推进AI Native战略，高频举办Agent黑客松，落地商家经营AI与GEO工具。",
       "matchLevel": "高匹配",
       "officialUrl": "https://job.youzan.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "closed",
@@ -9184,7 +9367,7 @@
       "highlights": "深耕数字医疗，聚焦临床决策辅助、用药助手与医疗文本大模型应用落地。",
       "matchLevel": "中匹配",
       "officialUrl": "https://www.liepin.com/zhaopin/?key=%E4%B8%81%E9%A6%99%E5%9B%AD%20AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
@@ -9249,7 +9432,7 @@
       "highlights": "杭州本土垂类龙头，面向政企采购数智化与跨境支付出海场景落地垂直大模型与Agent。",
       "matchLevel": "中匹配",
       "officialUrl": "https://www.liepin.com/zhaopin/?key=%E6%94%BF%E9%87%87%E4%BA%91%20AI",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "upcoming",
@@ -9308,7 +9491,7 @@
       "highlights": "基于“讯飞星火”大模型在智能办公（讯飞听见/数字员工）、教育、医疗与车载场景落地Agent。",
       "matchLevel": "中匹配",
       "officialUrl": "https://iflytek.zhiye.com/",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-02",
       "channels": {
         "daily": {
           "status": "open",
